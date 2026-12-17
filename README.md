@@ -1,16 +1,24 @@
-## Hi there 👋
+# Michael P. Goodman
 
-<!--
-**cssofny2/cssofny2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fractional CTO & AI Systems Architect | President, Computer Service Specialists of New York, LLC | Founder, SPHERE Research, LLC**
 
-Here are some ideas to get you started:
+Based in Rochester, NY. B2B work by appointment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Specialties
+
+- Infrastructure
+- Microsoft 365
+- Automation
+- Private / sovereign AI
+- Multi-agent systems
+
+## Links
+
+- Website: [michaelpgoodman.com](https://michaelpgoodman.com)
+- LinkedIn: [Michael P. Goodman](https://www.linkedin.com/in/michaelpgoodman-ny/)
+- Crunchbase: [Michael P. Goodman](https://www.crunchbase.com/person/michael-p-goodman)
+- X: [@MichaelPGoodma1](https://x.com/MichaelPGoodma1)
+- Medium: [@michael-p-goodman](https://medium.com/@michael-p-goodman)
+- YouTube: [@michaelpgoodman](https://www.youtube.com/@michaelpgoodman)
+- ORCID: [0009-0008-3796-5857](https://orcid.org/0009-0008-3796-5857)
+- SPHERE: [spheredesci.org](https://spheredesci.org)
