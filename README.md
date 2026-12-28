@@ -15,6 +15,8 @@ Based in Rochester, NY. B2B work by appointment.
 ## Links
 
 - Website: [michaelpgoodman.com](https://michaelpgoodman.com)
+- Email: [michael@michaelpgoodman.com](mailto:michael@michaelpgoodman.com)
+- Phone: 585-748-0966
 - LinkedIn: [Michael P. Goodman](https://www.linkedin.com/in/michaelpgoodman-ny/)
 - Crunchbase: [Michael P. Goodman](https://www.crunchbase.com/person/michael-p-goodman)
 - X: [@MichaelPGoodma1](https://x.com/MichaelPGoodma1)
